@@ -1,4 +1,8 @@
+from gym_management_classes import Member
+
 #welcomeing the customer
+class invalid_option(Exception):
+    pass
 gym_name = "Powerzone Gym"
 
 welcome = f"Welcome to {gym_name}!\nWe are happy to see you."
@@ -7,13 +11,13 @@ print(welcome)
 #members
 members = []   
 
-while true:
+while True:
     
     print("\n=====Powerzone Menu=====")
     print("1. Register New Member ")
     print("2. View Members ")
     print("3. search Member")
-    print("3. Exit")
+    print("4. Exit")
 
     choice = input("Choose an option:")
 
@@ -22,20 +26,15 @@ while true:
         phone = input("enter phone number : ")
         age = input("enter member age: ")
 
-        members.append({
-            "name": name,
-            "phone" : phone,
-            "age" : age
-        })
+        member = Member(name, phone, age)
+        members.append(member)
         print("member registered successfully")  
 
     elif choice == "2":
         print("\nGym members:") 
 
         for member in members:
-            print("Name:",member["name"])
-            print("phone", member["phone"])
-            print("age", member["age"])
+            member.display_member()
 
         print("Total members:", len(members))   
 
@@ -46,16 +45,19 @@ while true:
         found = False
 
         for member in members:
-            if member["name"].lower() == search_name.lower():
+            if member.name.lower() == search_name.lower():
                 print("Member found!")
-                print("name:" , member["name"])
-                print("phone:", member["phone"])
-                print("Age :",member["age"])
+                member.display_member()
                 found = True
 
         if found == False:
             print("Member not found!")
         
+    elif choice == "4":
+
+        print("Thank you for using powerzone gym!")
+        break
 
     else:
-        print("Invalid option")           
+
+        raise invalid_option(" invalid option ! ")         
