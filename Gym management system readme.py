@@ -1,7 +1,4 @@
-import time
-import pyautogui
-
-README_TEXT = """# PowerZone Gym Management System
+PowerZone Gym Management System
 
 ## 1. Project Overview
 
@@ -24,9 +21,9 @@ The system allows users to manage members, memberships, trainers, training sessi
 
 ## 3. Project Files
 
-- `gymManagement_system.py` — Main application and interactive menu.
-- `gym_management_classes.py` — Python classes used to represent gym records.
-- `members.txt` — Stores saved member information and is generated when the program saves the records.
+- `gymManagement_system.py`. Main application and interactive menu.
+- `gym_management_classes.py`. Python classes used to represent gym records.
+- `members.txt`. Stores saved member information and is generated when the program saves the records.
 
 ## 4. Requirements
 
@@ -38,9 +35,7 @@ The system allows users to manage members, memberships, trainers, training sessi
 1. Open the project folder in your terminal.
 2. Run the application:
 
-```bash
 python3 gymManagement_system.py
-```
 
 3. Follow the menu instructions and enter the required option.
 
@@ -55,20 +50,4 @@ To register a new member:
 
 The system will register the member and display a confirmation message.
 
-## 7. Technologies Used
 
-- Python
-- Object-Oriented Programming
-- Text File Handling
-- Exception Handling
-
-## 8. Course
-
-B100 – Introduction to Computer Programming with Python.
-"""
-
-print("Typing starts in 8 seconds.")
-print("Click inside the README.md editor now.")
-time.sleep(8)
-pyautogui.write(README_TEXT, interval=0.025)
-print("\nFinished typing README.md.")
