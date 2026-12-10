@@ -27,10 +27,6 @@ The purpose of this project is to apply Python programming concepts to a practic
 - gymManagement_system.py – main program and interactive menu.
 - gym_management_classes.py – contains the five main classes.
 
-## Requirements
-- Python 3 installed.
-- A code editor or terminal.
-
 ## How to Run
 1. Open the project folder in Terminal.
 2. Run:
@@ -53,3 +49,9 @@ The purpose of this project is to apply Python programming concepts to a practic
 
 ## Example Usage
 To register a new member, select option 1 and enter the requested information. To view registered members, select option 2.
+
+## File handling
+
+- Member records are in `members.txt` and loaded automatically when the program starts 
+
+- Other records are stored temporarily while the application is running.
