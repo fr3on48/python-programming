@@ -53,10 +53,3 @@ The purpose of this project is to apply Python programming concepts to a practic
 
 ## Example Usage
 To register a new member, select option 1 and enter the requested information. To view registered members, select option 2.
-
-## Technologies
-- Python
-- Object-Oriented Programming
-- File Handling
-- Exception Handling
-- Loops and Conditional Statements
