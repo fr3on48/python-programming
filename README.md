@@ -24,16 +24,18 @@ The purpose of this project is to apply Python programming concepts to a practic
 5. GymClass – stores gym class information.
 
 ## Project Files
-- gymManagement_system.py – main program and interactive menu.
-- gym_management_classes.py – contains the five main classes.
+- gymManagement_system.py - main program and interactive menu
+- member.py – contains the Member class.
+- membership.py – contains the Membership class.
+- trainer.py – contains the Trainer class.
+- payment.py – contains the Payment class.
+- gym_class.py – contains the GymClass class.
+- members.txt – stores member records.
+- README.md – project documentation.
 
 ## How to Run
 1. Open the project folder in Terminal.
-2. Run:
-
-   python3 gymManagement_system.py
-
-3. Follow the menu instructions.
+2. Run: python3 gymManagement_system.py
 
 ## Main Menu
 1. Register New Member

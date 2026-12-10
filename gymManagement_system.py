@@ -1,4 +1,8 @@
-from gym_management_classes import Member,Membership,Trainer ,Payment ,GymClass
+from member import Member
+from membership import Membership
+from trainer import Trainer
+from payment import Payment
+from gym_class import GymClass
 
 #welcomeing the customer
 class invalid_option(Exception):
@@ -86,6 +90,9 @@ while True:
             phone = input("enter phone number : ")       
             try:
                 age = int(input("enter member age : "))
+
+                if age <= 0:
+                    print("Age must be a positive integer.")
 
                 member = Member(member_id, name, phone, age)
                 members.append(member)
@@ -287,8 +294,9 @@ while True:
                         try:
                             amount = float(input("Enter payment amount: "))
                             date = input("Enter payment date (YYYY-MM-DD): ")
+                            payment_method = input("Enter payment method (cash, card, online): ")
 
-                            payment = Payment(payment_id, membership_id, amount, date)
+                            payment = Payment(payment_id, membership_id, amount, date, payment_method)
                             payments.append(payment)
 
                             print("Payment registered successfully!")
