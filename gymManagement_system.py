@@ -93,11 +93,11 @@ while True:
 
                 if age <= 0:
                     print("Age must be a positive integer.")
+                else:
+                    member = Member(member_id, name, phone, age)
+                    members.append(member)
 
-                member = Member(member_id, name, phone, age)
-                members.append(member)
-
-                print("Member registered successfully!")
+                    print("Member registered successfully!")
             except ValueError:
                 print("Invalid age input. Please enter a valid integer for age.")
 
